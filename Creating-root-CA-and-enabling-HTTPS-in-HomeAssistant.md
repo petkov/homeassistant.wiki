@@ -172,7 +172,7 @@ To add the root CA to Mac, refer to [this guide](https://techdocs.broadcom.com/u
 ## Android
 
 To add the root CA to Android:
-  - Copy the `homeassistant.crt` certificate to Google Drive.
+  - Copy the `home-network-root-ca.crt` certificate to Google Drive.
   - On your Android device, go to `Settings` -> `Security & privacy` -> `More security & privacy` -> `Encryption & credentials` -> `Install a certificate` -> `CA certificate` -> `Install anyway`
   - Select the certificate file from Google Drive. If this doesn't work, download the file and install it from the `Downloads` folder.
 
