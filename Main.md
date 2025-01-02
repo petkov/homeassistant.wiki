@@ -1,0 +1,1 @@
+* [Creating root CA and enabling HTTPS in HomeAssistant](https://github.com/petkov/homeassistant/wiki/Creating-root-CA-and-enabling-HTTPS-in-HomeAssistant)
